@@ -1,0 +1,22 @@
+.home-page {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.home-page .add-post-btn {
+    border-radius: 10px;
+    padding: 19px 30px;
+    background-color: #FFA902;
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 13px;
+    transition: background-color 0.2s;
+    max-width: 294px;
+    margin: 0 auto;
+}
+
+.home-page .add-post-btn:hover {
+    background-color: #F3A100;
+}

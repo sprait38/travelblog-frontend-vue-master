@@ -1,0 +1,93 @@
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.btn-primary-regist {
+  max-width: 234px;
+}
+
+.errorMessage {
+  position: relative;
+  top: 110px;
+  left: 190px;
+  background-color: transparent;
+  color: #d32f2f;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+
+.authPage {
+  width: 100%;
+  min-height: 739px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.authPage h2 {
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 100%;
+  text-align: center;
+  color: #141414;
+  margin: 0 0 30px;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.fieldError {
+  color: red;
+  font-size: 14px;
+  margin-top: 4px;
+  display: block;
+}
+
+.requiredStar {
+  color: red;
+  margin-right: 4px;
+}
+
+.inputError {
+  border-color: red !important;
+}
+
+.btn-primary {
+  background-color: #FFA902;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 19px 30px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 13px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #F3A100;
+}

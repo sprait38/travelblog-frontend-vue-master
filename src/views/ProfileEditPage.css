@@ -1,0 +1,60 @@
+.profile-edit-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.profile-edit-container .profile-avatar-column {
+    flex-shrink: 0;
+    text-align: center;
+    width: 240px;
+}
+
+.profile-edit-container .profile-info-column {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    flex-grow: 1;
+}
+
+
+.profile-edit .form-actions {
+    justify-content: space-between;
+}
+
+.password-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.password-section h3 {
+    margin-bottom: 8px;
+}
+
+.change-photo-button {
+    background: none;
+    border: none;
+    color: #FFA902;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 0;
+    transition: color 0.2s;
+}
+
+.change-photo-button span {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+
+.change-photo-button:hover {
+    color: #F3A100;
+}
+
+.change-photo-button svg {
+    fill: currentColor;
+}

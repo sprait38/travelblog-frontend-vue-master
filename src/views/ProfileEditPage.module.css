@@ -1,0 +1,199 @@
+.profilePage {
+  width: 100%;
+  margin: 0 auto;
+  background: transparent;
+  padding: 30px;
+}
+
+.profileEdit {
+  max-width: 968px;
+  margin: 0 auto;
+}
+
+.profileEditContainer {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.profileEdit hr {
+  margin: 40px 0 20px;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+.profileEdit h3 {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.profileAvatarColumn {
+  flex-shrink: 0;
+  text-align: center;
+  width: 240px;
+}
+
+.profileAvatarContainer {
+  margin-bottom: 15px;
+}
+
+.profileAvatar {
+  width: 240px;
+  height: 240px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.profileAvatarPlaceholder {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: #FFA902;
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  font-weight: bold;
+  border: 3px solid #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.changePhotoButton {
+  background: none;
+  border: none;
+  color: #FFA902;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.changePhotoButton span {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.changePhotoButton:hover {
+  color: #F3A100;
+}
+
+.changePhotoButton svg {
+  fill: currentColor;
+}
+
+.fotoIcon {
+  width: 32px;
+  height: 32px;
+  margin-right: 5px;
+  font-size: 1.2em;
+  vertical-align: middle;
+}
+
+.profileInfoColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  flex-grow: 1;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.formGroup input,
+.formGroup textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.requiredStar {
+  color: red;
+  margin-right: 4px;
+}
+
+.fieldError {
+  color: red;
+  font-size: 14px;
+  margin-top: 4px;
+  display: block;
+}
+
+.errorMessage {
+  color: #d32f2f;
+  background-color: #ffebee;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.passwordSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.passwordSection h3 {
+  margin-bottom: 8px;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.formActions {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.btnPrimary {
+  background-color: #FFA902;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 19px 30px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 13px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btnPrimary:hover {
+  background-color: #F3A100;
+}
+
+.btnSecondary {
+  background-color: transparent;
+  border: 1px solid #FFA902;
+  border-radius: 10px;
+  padding: 19px 30px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #FFA902;
+}
+
+.btnSecondary:hover {
+  background-color: #FFF2E0;
+}

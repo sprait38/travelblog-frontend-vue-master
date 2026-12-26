@@ -1,0 +1,75 @@
+.create-post-page {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0 auto;
+    background: white;
+    padding: 28px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.create-post-page h2 {
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 100%;
+    color: #141414;
+    margin: 0 auto 20px;
+}
+
+.create-post-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    min-width: 695px;
+    margin: 0 auto;
+}
+
+.create-post-page .form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.btn-secondary svg {
+    width: 24px;
+    height: 24px;
+    background-color: transparent;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+.file-upload-wrapper {
+    display: flex;
+}
+
+.file-upload-wrapper .custom-file-input {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 16px;
+    background-color: transparent;
+    border: 1px solid #D9D9D9;
+    border-radius: 2px;
+    cursor: pointer;
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.85);
+    transition: background-color 0.2s;
+}
+
+.custom-file-input:hover {
+    background-color: #e0e0e0;
+}
+
+.custom-file-input svg {
+    width: 14px;
+    height: 14px;
+    fill: currentColor;
+}
+
+.file-name {
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

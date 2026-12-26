@@ -1,0 +1,145 @@
+.createPostPage {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0 auto;
+  background: white;
+  padding: 28px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.createPostPage h2 {
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 100%;
+  color: #141414;
+  margin: 0 auto 20px;
+}
+
+.createPostPage form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  min-width: 695px;
+  margin: 0 auto;
+}
+
+.createPostPage .formActions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.btnSecondary svg {
+  width: 24px;
+  height: 24px;
+  background-color: transparent;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+.fileUploadWrapper {
+  display: flex;
+}
+
+.fileUploadWrapper .customFileInput {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 16px;
+  background-color: transparent;
+  border: 1px solid #D9D9D9;
+  border-radius: 2px;
+  cursor: pointer;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.85);
+  transition: background-color 0.2s;
+}
+
+.customFileInput:hover {
+  background-color: #e0e0e0;
+}
+
+.customFileInput svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+.fileName {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.formGroup {
+  margin-bottom: 30px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.formGroup img {
+  max-width: 200px;
+  margin-top: 10px;
+  display: block;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.fieldError {
+  color: red;
+  font-size: 14px;
+  margin-top: 4px;
+  display: block;
+}
+
+.btnPrimary {
+  background-color: #FFA902;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 19px 30px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 13px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btnPrimary:hover {
+  background-color: #F3A100;
+}
+
+.charCounter {
+  text-align: right;
+  font-size: 14px;
+  color: #666;
+  margin-top: 5px;
+}
+
+.btnSecondary {
+  background-color: transparent;
+  border: 1px solid #FFA902;
+  border-radius: 10px;
+  padding: 19px 30px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #FFA902;
+}
+
+.btnSecondary:hover {
+  background-color: #FFF2E0;
+}

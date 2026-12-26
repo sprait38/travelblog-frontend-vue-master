@@ -1,0 +1,26 @@
+.notFound {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.notFound h1 {
+  font-size: 72px;
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+.notFound p {
+  font-size: 24px;
+  margin-bottom: 30px;
+  color: #666;
+}
+
+.notFound a {
+  color: #0066cc;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.notFound a:hover {
+  text-decoration: underline;
+}

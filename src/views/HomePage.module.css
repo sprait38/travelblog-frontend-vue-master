@@ -1,0 +1,29 @@
+.homePage {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.homePage .addPostBtn {
+  border-radius: 10px;
+  padding: 19px 30px;
+  background-color: #FFA902;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 13px;
+  transition: background-color 0.2s;
+  max-width: 294px;
+  margin: 0 auto;
+}
+
+.homePage .addPostBtn:hover {
+  background-color: #F3A100;
+}
+
+/* Added missing grid */
+.postsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+}

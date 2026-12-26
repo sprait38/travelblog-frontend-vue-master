@@ -1,0 +1,126 @@
+.post {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.post__full {
+    margin-bottom: 30px;
+}
+
+.post__photo {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.post__content{
+    margin: 0 auto;
+    max-width: 968px;
+}
+
+.post__title {
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 100%;
+    color: #141414;
+    margin: 0 0 15px;
+}
+
+.post__description {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+    margin: 0 0 15px;
+}
+
+.post__location {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #868383;
+}
+
+.post__author {
+    margin-top: 50px;
+}
+
+.post__author h3 {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+    margin-bottom: 5px;
+}
+
+.post__author p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #000000;
+    margin-bottom: 5px;
+}
+
+.post__comments {
+    display: flex;
+    flex-direction: column;
+    margin: 50px auto 30px;
+    max-width: 968px;
+    gap: 30px;
+}
+
+.comment {
+    display: flex;
+    flex-direction: column;
+}
+
+.comment strong {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+    margin: 0 0 4px;
+}
+
+.comment-date {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #868383;
+    margin: 0 0 5px;
+}
+
+.comment p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+}
+
+.post__actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 968px;
+}
+
+.post__actions .add-post-btn {
+    border-radius: 10px;
+    padding: 19px 29px;
+    background-color: #FFA902;
+    border: none;
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 13px;
+    transition: background-color 0.2s;
+    margin-left: auto;
+}
+
+.post__actions .add-post-btn:hover {
+    background-color: #F3A100;
+}
